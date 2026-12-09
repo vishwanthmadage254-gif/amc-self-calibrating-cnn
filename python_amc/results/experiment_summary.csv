@@ -1,0 +1,5 @@
+Experiment,Configuration,Clean_Pct,Gain_Pct,DC_Pct,Combined_Pct,Latency_ms,NumParams,FP32_KB
+ExpA,A: Baseline + Clean Train,92.2,51.28,87.71,46.69,0.1266,22316,87.17
+ExpB,B: Self-Cal + Clean Train,92.09,92.84,92.95,91.77,0.1282,22316,87.17
+ExpC,C: Baseline + Impairment Train,85.26,83.76,85.04,83.87,0.1322,22316,87.17
+ExpD,D: Self-Cal + Impairment Train,87.71,87.29,86.75,91.24,0.1439,22316,87.17
